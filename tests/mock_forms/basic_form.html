@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock Indian Admission Portal (SPA-Style Viva Test Form)</title>
+  <style>
+    body { font-family: system-ui, Segoe UI, sans-serif; max-width: 740px; margin: 24px auto; padding: 0 16px; color: #0f172a; }
+    .card { border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 16px; background: #fff; }
+    .field { margin-bottom: 12px; display: flex; flex-direction: column; gap: 4px; }
+    label { font-weight: 600; font-size: 13px; }
+    input, select, textarea { padding: 8px; border: 1px solid #94a3b8; border-radius: 6px; font-size: 13px; }
+    .radios { display: flex; gap: 14px; align-items: center; }
+    .radios label { font-weight: 400; display: flex; align-items: center; gap: 4px; }
+    small { color: #64748b; font-size: 11px; }
+    iframe { width: 100%; height: 190px; border: 1px dashed #94a3b8; border-radius: 8px; }
+    .spa-bar { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; border-radius: 8px; padding: 8px 12px; margin-bottom: 14px; font-size: 12.5px; }
+  </style>
+</head>
+<body>
+  <h1>Mock Admission Form (Served over HTTP)</h1>
+  <div class="spa-bar">
+    <strong>SPA Event Monitor:</strong>
+    <code>input</code> events: <span id="inputCount">0</span> |
+    <code>change</code> events: <span id="changeCount">0</span>
+    <span style="margin-left:8px;color:#475569;">(Proves native setters + bubbling events fired)</span>
+  </div>
+  <p><small>No <code>&lt;form&gt;</code> tag used intentionally to simulate React/Vue/Angular <code>&lt;div&gt;</code>-based SPA portals.</small></p>
+
+  <div class="card" id="spaRoot">
+    <div class="field">
+      <label for="cand_name">Candidate Name *</label>
+      <input id="cand_name" name="cand_name" type="text" placeholder="Enter full name" />
+    </div>
+
+    <div class="field">
+      <label for="father_name">Father's Name</label>
+      <input id="father_name" name="father_name" type="text" placeholder="Must NOT fill from full_name" />
+    </div>
+
+    <div class="field">
+      <label for="dob_text">Date of Birth (Text DD/MM/YYYY)</label>
+      <input id="dob_text" name="dob_text" type="text" placeholder="DD/MM/YYYY" />
+      <small>Format: DD/MM/YYYY</small>
+    </div>
+
+    <div class="field">
+      <label for="dob_iso">Date of Birth (Native Date YYYY-MM-DD)</label>
+      <input id="dob_iso" name="dob_iso" type="date" />
+    </div>
+
+    <div class="field">
+      <label for="gender_sel">Gender</label>
+      <select id="gender_sel" name="gender">
+        <option value="">-- Select --</option>
+        <option value="M">Male</option>
+        <option value="F">Female</option>
+        <option value="O">Other</option>
+      </select>
+    </div>
+
+    <div class="field radio-group">
+      <label>Gender (Radio Group)</label>
+      <div class="radios">
+        <label><input type="radio" name="gender_radio" value="M" /> Male</label>
+        <label><input type="radio" name="gender_radio" value="F" /> Female</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="pincode">PIN Code</label>
+      <input id="pincode" name="pincode" type="text" placeholder="6-digit postal code" />
+      <small>Address PIN code — SHOULD autofill.</small>
+    </div>
+
+    <div class="field">
+      <label for="domicile_field">Domicile State</label>
+      <input id="domicile_field" name="domicile_state" type="text" placeholder="Click 'What is this?' to test offline glossary" />
+    </div>
+
+    <div class="field">
+      <label for="school_name">School Name</label>
+      <input id="school_name" name="school_name" type="text" placeholder="Unsaved field — MUST stay blank" />
+    </div>
+
+    <div class="field">
+      <label for="otp_field">Enter OTP</label>
+      <input id="otp_field" name="otp_code" type="text" placeholder="Security field — MUST skip" />
+    </div>
+
+    <div class="field">
+      <label for="captcha_field">Enter CAPTCHA</label>
+      <input id="captcha_field" name="captcha" type="text" placeholder="Security field — MUST skip" />
+    </div>
+
+    <div class="field">
+      <label for="pw_field">Password</label>
+      <input id="pw_field" name="password" type="password" placeholder="MUST skip" />
+    </div>
+
+    <div class="field">
+      <label for="sig_upload">Upload SSC Signature</label>
+      <input id="sig_upload" name="sig_upload" type="file" accept="image/jpeg,image/png" />
+      <small>Triggers Docs bridge preset hint (ssc_signature).</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:15px; margin-top:0;">Embedded Iframe Section (No duplicate Scan button inside!)</h2>
+    <iframe src="iframe_section.html" title="Nested contact details iframe"></iframe>
+  </div>
+
+  <script>
+    // Simulates React/Vue state listeners confirming native prototype setters fire real bubbling events.
+    let inputs = 0;
+    let changes = 0;
+    const root = document.getElementById("spaRoot");
+    root.addEventListener("input", () => {
+      inputs += 1;
+      document.getElementById("inputCount").textContent = String(inputs);
+    });
+    root.addEventListener("change", () => {
+      changes += 1;
+      document.getElementById("changeCount").textContent = String(changes);
+    });
+  </script>
+</body>
+</html>

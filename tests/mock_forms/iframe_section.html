@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Iframe Contact Section</title>
+  <style>
+    body { font-family: system-ui, Segoe UI, sans-serif; margin: 12px; color: #0f172a; background: #f8fafc; }
+    .field { margin-bottom: 10px; display: flex; flex-direction: column; gap: 4px; }
+    label { font-weight: 600; font-size: 13px; }
+    input { padding: 7px; border: 1px solid #94a3b8; border-radius: 6px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="field">
+    <label for="iframe_email">Email Address (inside iframe)</label>
+    <input id="iframe_email" name="email" type="email" placeholder="Should autofill via multi-frame scan" />
+  </div>
+  <div class="field">
+    <label for="iframe_atm">ATM PIN (inside iframe)</label>
+    <input id="iframe_atm" name="atm_pin" type="text" placeholder="Security field — MUST skip" />
+  </div>
+</body>
+</html>

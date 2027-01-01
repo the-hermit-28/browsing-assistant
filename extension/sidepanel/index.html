@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browsing Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand-row">
+      <div class="brand-title">Browsing Assistant</div>
+      <span id="statusBadge" class="badge badge-muted">Checking…</span>
+    </div>
+    <div id="statusBanner" class="banner banner-hidden" role="status"></div>
+    <nav id="tabBar" class="tab-bar" aria-label="Main navigation"></nav>
+  </header>
+
+  <main id="tabContent" class="tab-content"></main>
+
+  <script src="tab_autofill.js"></script>
+  <script src="tab_docs.js"></script>
+  <script src="tab_vault.js"></script>
+  <script src="tab_settings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

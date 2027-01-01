@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Browsing Assistant (India Forms & Docs)",
+  "version": "1.0.0",
+  "description": "Local-first smart autofill, field explainer, and document optimizer powered by your local Python FastAPI backend.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0owm+7DqLe9ZTvea8wirmiwOV3seliAKFV8JXba4mInze2l6zDJGBIprnpcEL/xwLvT82M8+yDmF4YTKtmEhAaCMS5CCSe8UePcZ9pxskhv9gHBufwZw9S7gHjGqQ/9LcG7WyKDz7YS/sJd3pWlolW4wuF2WRpunaOA60728enut2y9lJWkRSjDw/P5RGIYjZcdi2rn6/QoY1oYOiaVoKqCAHhhCd8KlCqIwGc+jxHw/cWIuKdAfKXyKROvOxmE2Q6HyjDnSU70q53QYR6pV2ygpJM90lmaGad3o1cG3j/yxpfFy80wFtxdOXDFvQ3GJHIFbqzkN8QQtFt8EM08S0QIDAQAB",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "storage",
+    "scripting",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "action": {
+    "default_title": "Open Browsing Assistant",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel/index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

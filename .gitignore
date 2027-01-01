@@ -1,0 +1,29 @@
+# Python virtual environment & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets, local keys, and user data
+.env
+*.env
+*.key
+*.pem
+vault.db
+vault.db-*
+presets_user.json
+*.log
+
+# Packaging / build artifacts
+build/
+dist/
+*.spec.bak
+Output/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

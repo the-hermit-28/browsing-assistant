@@ -1,0 +1,107 @@
+[
+  {
+    "term": "Domicile",
+    "aliases": ["domicile state", "state of domicile", "domicile certificate", "native state"],
+    "explanation": "The Indian state or union territory where you legally and permanently reside. Many exams and state scholarships ask for a Domicile Certificate issued by your Tehsildar/SDM."
+  },
+  {
+    "term": "Non-Creamy Layer",
+    "aliases": ["ncl", "obc-ncl", "obc non creamy layer", "non creamy layer certificate"],
+    "explanation": "An OBC sub-category eligible for reservation based on family income and criteria set by the government. You need a valid, recent OBC-NCL certificate if you select this option."
+  },
+  {
+    "term": "Aadhaar Virtual ID",
+    "aliases": ["aadhaar vid", "aadhar vid", "vid", "virtual id"],
+    "explanation": "A temporary, revocable 16-digit number mapped to your Aadhaar number so you can verify identity on portals without sharing your actual 12-digit Aadhaar number. You can generate it on myAadhaar."
+  },
+  {
+    "term": "IFSC Code",
+    "aliases": ["ifsc", "bank ifsc", "branch ifsc code"],
+    "explanation": "An 11-character alphanumeric code identifying a specific bank branch in India (format: 4 letters + '0' + 6 letters/digits, e.g., SBIN0001234). Printed on your passbook and cheque leaf."
+  },
+  {
+    "term": "APAAR ID",
+    "aliases": ["apaar", "abc id", "academic bank of credits", "apaar abc id"],
+    "explanation": "Automated Permanent Academic Account Registry (12-digit student ID linked with ABC/DigiLocker) used by Indian colleges and universities to track academic credits and degrees."
+  },
+  {
+    "term": "Category Certificate",
+    "aliases": ["caste certificate", "sc st certificate", "obc certificate", "reservation certificate"],
+    "explanation": "An official government certificate confirming your reservation category (SC, ST, OBC-NCL, or EWS). Make sure it matches the authority and issue-date rules in the exam notification."
+  },
+  {
+    "term": "EWS Certificate",
+    "aliases": ["economically weaker section", "ews", "income and asset certificate"],
+    "explanation": "Income and Asset Certificate issued for General-category candidates meeting government EWS limits, usually valid for a specific financial year."
+  },
+  {
+    "term": "Creamy Layer",
+    "aliases": ["obc creamy layer", "cl"],
+    "explanation": "OBC families whose income/status exceeds the government threshold. Creamy Layer candidates are treated as General/Unreserved for reservation benefits."
+  },
+  {
+    "term": "Permanent Address",
+    "aliases": ["home address", "permanent residential address"],
+    "explanation": "Your long-term/family residential address (often matching your domicile proof or Aadhaar), even if you currently live in a hostel or rented room elsewhere."
+  },
+  {
+    "term": "Correspondence Address",
+    "aliases": ["present address", "mailing address", "communication address", "current address"],
+    "explanation": "The address where you currently live and can receive physical letters, admit cards, or parcels (e.g., your hostel, PG, or rented apartment)."
+  },
+  {
+    "term": "PAN Number",
+    "aliases": ["pan", "permanent account number", "pan card"],
+    "explanation": "A 10-character alphanumeric tax ID issued by the Income Tax Department of India (format: 5 letters + 4 digits + 1 letter)."
+  },
+  {
+    "term": "Annual Family Income",
+    "aliases": ["annual income", "family income", "parents income"],
+    "explanation": "Total combined yearly income of your parents/guardians (or spouse, if applicable) from all sources, matching your latest Income Certificate or ITR."
+  },
+  {
+    "term": "PwBD",
+    "aliases": ["pwd", "divyangjan", "benchmark disability", "person with benchmark disability"],
+    "explanation": "Person with Benchmark Disability (40% or more specified disability certified by a medical authority), eligible for designated reservation or scribe facilities."
+  },
+  {
+    "term": "Ex-Serviceman",
+    "aliases": ["esm", "ex serviceman"],
+    "explanation": "A candidate who has served in the Indian Armed Forces (Army, Navy, or Air Force) and retired/been discharged as defined by official government rules."
+  },
+  {
+    "term": "Bonafide Certificate",
+    "aliases": ["bonafide", "study certificate"],
+    "explanation": "A letter issued by your school or college confirming that you are (or were) officially enrolled there as a student."
+  },
+  {
+    "term": "Transfer Certificate",
+    "aliases": ["tc", "school leaving certificate", "slc", "college leaving certificate"],
+    "explanation": "An official document issued when leaving a school or college, required during admission to a new institution."
+  },
+  {
+    "term": "Migration Certificate",
+    "aliases": ["migration"],
+    "explanation": "A certificate issued by your previous board or university allowing you to enroll in a different board or university."
+  },
+  {
+    "term": "MICR Code",
+    "aliases": ["micr", "magnetic ink character recognition"],
+    "explanation": "A 9-digit bank branch code used for cheque clearing, printed at the bottom of a cheque leaf next to the cheque number."
+  },
+  {
+    "term": "Minority Status",
+    "aliases": ["minority community", "religious minority"],
+    "explanation": "Indicates whether you belong to a government-notified minority community (such as Muslim, Christian, Sikh, Buddhist, Jain, or Parsi)."
+  },
+  {
+    "term": "Roll Number",
+    "aliases": ["roll no", "board roll no", "exam roll number"],
+    "explanation": "Your unique examination seat/candidate number printed on your board marksheet or admit card."
+  },
+  {
+    "term": "DigiLocker",
+    "aliases": ["digilocker id", "digilocker account"],
+    "explanation": "The Government of India's digital wallet for storing legally valid electronic copies of Aadhaar, PAN, driving license, and board marksheets."
+  }
+]

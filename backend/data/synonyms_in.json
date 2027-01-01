@@ -1,0 +1,253 @@
+{
+  "full_name": [
+    "full name",
+    "candidate name",
+    "candidate's name",
+    "applicant name",
+    "applicant's name",
+    "student name",
+    "student's name",
+    "name of candidate",
+    "name of applicant",
+    "name of the candidate",
+    "name of the applicant",
+    "name as per 10th",
+    "name as per matriculation",
+    "name as per aadhaar",
+    "name",
+    "your name"
+  ],
+  "first_name": [
+    "first name",
+    "given name",
+    "candidate first name",
+    "applicant first name"
+  ],
+  "middle_name": [
+    "middle name",
+    "candidate middle name"
+  ],
+  "last_name": [
+    "last name",
+    "surname",
+    "family name",
+    "candidate surname"
+  ],
+  "father_name": [
+    "father name",
+    "father's name",
+    "fathers name",
+    "name of father",
+    "father full name",
+    "father's full name",
+    "s o",
+    "son of",
+    "daughter of"
+  ],
+  "mother_name": [
+    "mother name",
+    "mother's name",
+    "mothers name",
+    "name of mother",
+    "mother full name",
+    "mother's full name"
+  ],
+  "guardian_name": [
+    "guardian name",
+    "guardian's name",
+    "local guardian name",
+    "parent guardian name"
+  ],
+  "spouse_name": [
+    "spouse name",
+    "spouse's name",
+    "husband name",
+    "husband's name",
+    "wife name",
+    "wife's name"
+  ],
+  "dob": [
+    "dob",
+    "d o b",
+    "date of birth",
+    "birth date",
+    "birthdate",
+    "date of birth dd mm yyyy",
+    "candidate dob"
+  ],
+  "gender": [
+    "gender",
+    "sex",
+    "candidate gender",
+    "applicant gender"
+  ],
+  "category": [
+    "category",
+    "social category",
+    "reservation category",
+    "caste category",
+    "community",
+    "quota category"
+  ],
+  "email": [
+    "email",
+    "email id",
+    "email address",
+    "e-mail",
+    "e-mail id",
+    "e-mail address",
+    "registered email",
+    "candidate email"
+  ],
+  "mobile": [
+    "mobile",
+    "mobile no",
+    "mobile number",
+    "phone",
+    "phone no",
+    "phone number",
+    "contact number",
+    "contact no",
+    "whatsapp number",
+    "registered mobile"
+  ],
+  "address_line1": [
+    "address",
+    "address line 1",
+    "street address",
+    "house no street",
+    "house number",
+    "locality",
+    "flat house no",
+    "residential address"
+  ],
+  "address_line2": [
+    "address line 2",
+    "landmark",
+    "area locality",
+    "sub locality",
+    "post office"
+  ],
+  "permanent_address": [
+    "permanent address",
+    "permanent residential address",
+    "home address permanent"
+  ],
+  "correspondence_address": [
+    "correspondence address",
+    "present address",
+    "current address",
+    "mailing address",
+    "communication address",
+    "temporary address"
+  ],
+  "city": [
+    "city",
+    "town",
+    "city town",
+    "village city",
+    "city village"
+  ],
+  "district": [
+    "district",
+    "dist",
+    "home district"
+  ],
+  "state": [
+    "state",
+    "state ut",
+    "state union territory",
+    "province"
+  ],
+  "pincode": [
+    "pin",
+    "pin code",
+    "pincode",
+    "postal code",
+    "zip",
+    "zip code",
+    "area pin code",
+    "postal pin"
+  ],
+  "country": [
+    "country",
+    "nation"
+  ],
+  "nationality": [
+    "nationality",
+    "citizenship"
+  ],
+  "pan_number": [
+    "pan",
+    "pan no",
+    "pan number",
+    "pan card number",
+    "permanent account number"
+  ],
+  "aadhaar_vid": [
+    "aadhaar vid",
+    "aadhar vid",
+    "virtual id",
+    "aadhaar virtual id",
+    "vid number"
+  ],
+  "ifsc_code": [
+    "ifsc",
+    "ifsc code",
+    "bank ifsc",
+    "branch ifsc code"
+  ],
+  "bank_account": [
+    "bank account",
+    "bank account number",
+    "account number",
+    "account no"
+  ],
+  "school_name": [
+    "school name",
+    "name of school",
+    "institution name",
+    "college name",
+    "name of institution"
+  ],
+  "roll_number": [
+    "roll no",
+    "roll number",
+    "exam roll number",
+    "10th roll number",
+    "12th roll number",
+    "board roll no"
+  ],
+  "annual_income": [
+    "annual income",
+    "annual family income",
+    "family income",
+    "gross annual income",
+    "parents income"
+  ],
+  "religion": [
+    "religion",
+    "religious affiliation"
+  ],
+  "marital_status": [
+    "marital status",
+    "civil status"
+  ],
+  "blood_group": [
+    "blood group",
+    "blood type"
+  ],
+  "domicile_state": [
+    "domicile",
+    "domicile state",
+    "state of domicile",
+    "native state"
+  ],
+  "apaar_id": [
+    "apaar",
+    "apaar id",
+    "abc id",
+    "academic bank of credits id",
+    "apaar abc id"
+  ]
+}
